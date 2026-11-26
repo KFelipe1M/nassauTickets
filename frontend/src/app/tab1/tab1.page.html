@@ -1,0 +1,98 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>NassauTickets-Fila de atendimento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">NassauTickets-Fila de atendimento</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="page-wrapper">
+    @if (config$ | async; as config) {
+    <ion-card class="hero-card">
+      <ion-card-header>
+        <ion-card-subtitle>{{ config.nomeLaboratorio }}</ion-card-subtitle>
+        <ion-card-title>Fila de atendimento</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <p>Expediente: {{ config.inicioExpediente }} às {{ config.fimExpediente }}</p>
+      </ion-card-content>
+    </ion-card>
+    }
+
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Emitir uma senha</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <div class="tipo-grid">
+          @for (tipo of tipos; track tipo) {
+          <ion-button class="tipo-button" [color]="corTipo[tipo]" (click)="emitir(tipo)">
+            {{ tipo }} · {{ rotulosTipo[tipo] }}
+          </ion-button>
+          }
+        </div>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Senha em atendimento</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        @if (senhaAtual$ | async; as senha) {
+        <div class="senha-atual">
+          <span [class]="'senha-codigo tipo-' + senha.tipo">
+            {{ senha.tipo }}-{{ senha.sequencia | number:'3.0' }}
+          </span>
+          <div>
+            <h2>{{ senha.id }}</h2>
+            <p>{{ textoEstado(senha.estado) }} • Guichê {{ senha.guiche ?? '—' }} • {{ formatarHora(senha.chamadaEm) }}</p>
+          </div>
+        </div>
+        <div class="acoes">
+          <ion-button size="small" fill="outline" [disabled]="!podeRechamar()" (click)="rechamar()">Rechamar</ion-button>
+          <ion-button size="small" color="primary" [disabled]="!podeIniciar()" (click)="iniciar()">Iniciar</ion-button>
+          <ion-button size="small" color="success" [disabled]="!podeFinalizar()" (click)="encerrar()">Encerrar</ion-button>
+          <ion-button size="small" color="danger" fill="outline" [disabled]="!podeRegistrarAusencia()" (click)="ausente()">
+            Não compareceu
+          </ion-button>
+        </div>
+        } @else {
+        <p class="vazio">Nenhuma senha em atendimento.</p>
+        }
+
+        <ion-button expand="block" color="primary" class="ion-margin-top" [disabled]="!podeChamar()" (click)="chamar()">
+          Chamar próxima senha
+        </ion-button>
+      </ion-card-content>
+    </ion-card>
+
+    @if (ultimasChamadas$ | async; as chamadas) {
+    @if (chamadas.length > 0) {
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Últimas 5 senhas chamadas</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list lines="full">
+          @for (senha of chamadas; track senha.id) {
+          <ion-item>
+            <ion-label>
+              <h3>{{ senha.id }}</h3>
+              <p>Guichê {{ senha.guiche ?? '—' }} • {{ formatarHora(senha.chamadaEm) }}</p>
+            </ion-label>
+            <ion-badge slot="end" [color]="corTipo[senha.tipo]">{{ senha.tipo }}</ion-badge>
+          </ion-item>
+          }
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+    }
+    }
+  </div>
+</ion-content>

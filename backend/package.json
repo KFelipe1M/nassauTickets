@@ -1,0 +1,12 @@
+{
+  "name": "controle-atendimento-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API local do Controle de Atendimento (Node puro + MySQL)",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mysql2": "^3.19.0"
+  }
+}

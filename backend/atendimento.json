@@ -1,0 +1,168 @@
+{
+  "senhas": [
+    {
+      "id": "261126-SE013",
+      "tipo": "SE",
+      "sequencia": 13,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:14:22.894Z"
+    },
+    {
+      "id": "261126-SE012",
+      "tipo": "SE",
+      "sequencia": 12,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:14:22.670Z"
+    },
+    {
+      "id": "261126-SE011",
+      "tipo": "SE",
+      "sequencia": 11,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:14:22.487Z"
+    },
+    {
+      "id": "261126-SE010",
+      "tipo": "SE",
+      "sequencia": 10,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:14:22.306Z"
+    },
+    {
+      "id": "261126-SE009",
+      "tipo": "SE",
+      "sequencia": 9,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:14:22.109Z"
+    },
+    {
+      "id": "261126-SE008",
+      "tipo": "SE",
+      "sequencia": 8,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:14:21.928Z"
+    },
+    {
+      "id": "261126-SE007",
+      "tipo": "SE",
+      "sequencia": 7,
+      "estado": "ATENDIDA",
+      "emitidaEm": "2026-11-26T21:13:30.661Z",
+      "chamadaEm": "2026-11-26T21:13:33.379Z",
+      "inicioAtendimentoEm": "2026-11-26T21:13:34.594Z",
+      "fimAtendimentoEm": "2026-11-26T21:13:38.244Z",
+      "guiche": "01",
+      "atendente": "Atendente 01",
+      "tempoAtendimentoSegundos": 60
+    },
+    {
+      "id": "261126-SE006",
+      "tipo": "SE",
+      "sequencia": 6,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:13:30.429Z"
+    },
+    {
+      "id": "261126-SE005",
+      "tipo": "SE",
+      "sequencia": 5,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:13:30.262Z"
+    },
+    {
+      "id": "261126-SE004",
+      "tipo": "SE",
+      "sequencia": 4,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:13:30.086Z"
+    },
+    {
+      "id": "261126-SE003",
+      "tipo": "SE",
+      "sequencia": 3,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:13:29.914Z"
+    },
+    {
+      "id": "261126-SG004",
+      "tipo": "SG",
+      "sequencia": 4,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T21:13:29.013Z"
+    },
+    {
+      "id": "261126-SP002",
+      "tipo": "SP",
+      "sequencia": 2,
+      "estado": "ATENDIDA",
+      "emitidaEm": "2026-11-26T20:18:13.350Z",
+      "chamadaEm": "2026-11-26T20:18:15.007Z",
+      "inicioAtendimentoEm": "2026-11-26T20:18:16.931Z",
+      "fimAtendimentoEm": "2026-11-26T20:18:18.940Z",
+      "guiche": "01",
+      "atendente": "Atendente 01",
+      "tempoAtendimentoSegundos": 952
+    },
+    {
+      "id": "261126-SP001",
+      "tipo": "SP",
+      "sequencia": 1,
+      "estado": "ATENDIDA",
+      "emitidaEm": "2026-11-26T20:18:07.959Z",
+      "chamadaEm": "2026-11-26T21:14:24.291Z",
+      "inicioAtendimentoEm": "2026-11-26T21:14:30.974Z",
+      "fimAtendimentoEm": "2026-11-26T21:14:32.441Z",
+      "guiche": "01",
+      "atendente": "Atendente 01",
+      "tempoAtendimentoSegundos": 699
+    },
+    {
+      "id": "261126-SG003",
+      "tipo": "SG",
+      "sequencia": 3,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T20:18:03.720Z"
+    },
+    {
+      "id": "261126-SG002",
+      "tipo": "SG",
+      "sequencia": 2,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T20:18:03.505Z"
+    },
+    {
+      "id": "261126-SG001",
+      "tipo": "SG",
+      "sequencia": 1,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T20:18:03.329Z"
+    },
+    {
+      "id": "261126-SE002",
+      "tipo": "SE",
+      "sequencia": 2,
+      "estado": "ATENDIDA",
+      "emitidaEm": "2026-11-26T20:18:02.345Z",
+      "chamadaEm": "2026-11-26T20:18:04.716Z",
+      "inicioAtendimentoEm": "2026-11-26T20:18:10.649Z",
+      "fimAtendimentoEm": "2026-11-26T20:18:11.898Z",
+      "guiche": "01",
+      "atendente": "Atendente 01",
+      "tempoAtendimentoSegundos": 60
+    },
+    {
+      "id": "261126-SE001",
+      "tipo": "SE",
+      "sequencia": 1,
+      "estado": "AGUARDANDO",
+      "emitidaEm": "2026-11-26T20:18:00.560Z"
+    }
+  ],
+  "sequencias": {
+    "SP": 2,
+    "SG": 4,
+    "SE": 13
+  },
+  "dataSequencia": "261126",
+  "atualizadoEm": "2026-11-26T21:14:32.442Z"
+}

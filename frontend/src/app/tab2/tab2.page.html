@@ -1,0 +1,50 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Perfil</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="page-wrapper">
+    <ion-card class="perfil-card">
+      <ion-card-header>
+        <div class="avatar">
+          <ion-icon name="person-outline"></ion-icon>
+        </div>
+        <ion-card-title>{{ config.nomeAtendente || 'Atendente' }}</ion-card-title>
+        <ion-card-subtitle>Guichê {{ config.guiche }}</ion-card-subtitle>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-badge [color]="config.perfil === 'gestor' ? 'primary' : 'medium'">
+          {{ config.perfil === 'gestor' ? 'Gestor' : 'Atendente' }}
+        </ion-badge>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Meus dados</ion-card-title>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list lines="full">
+          <ion-item>
+            <ion-input label="Nome" labelPlacement="stacked" [(ngModel)]="config.nomeAtendente"></ion-input>
+          </ion-item>
+          <ion-item>
+            <ion-input label="Guichê" labelPlacement="stacked" [(ngModel)]="config.guiche"></ion-input>
+          </ion-item>
+          <ion-item>
+
+          </ion-item>
+        </ion-list>
+        <ion-button expand="block" class="ion-margin-top" (click)="salvar()">Salvar</ion-button>
+      </ion-card-content>
+    </ion-card>
+  </div>
+</ion-content>

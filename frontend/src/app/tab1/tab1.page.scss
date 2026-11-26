@@ -1,0 +1,61 @@
+.page-wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 8px 24px;
+}
+
+.hero-card {
+  --background: var(--ion-color-primary-tint);
+}
+
+.tipo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.tipo-button {
+  min-height: 56px;
+  text-transform: none;
+  font-weight: 600;
+}
+
+.senha-atual {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.senha-atual h2,
+.senha-atual p {
+  margin: 0;
+}
+
+.senha-codigo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.tipo-SP {
+  color: var(--ion-color-success);
+}
+
+.tipo-SG {
+  color: var(--ion-color-primary);
+}
+
+.tipo-SE {
+  color: var(--ion-color-danger);
+}
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.vazio {
+  color: var(--ion-color-medium);
+  font-size: 0.9rem;
+}

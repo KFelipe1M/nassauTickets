@@ -1,0 +1,13 @@
+.page-wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 8px 24px;
+}
+
+.sobre-card {
+  --background: var(--ion-color-primary-tint);
+}
+
+ion-label p {
+  color: var(--ion-color-medium-shade);
+}

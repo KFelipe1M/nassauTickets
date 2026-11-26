@@ -1,0 +1,26 @@
+.page-wrapper {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 8px 8px 24px;
+}
+
+.perfil-card {
+  --background: var(--ion-color-primary-tint);
+}
+
+.avatar {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ion-color-primary);
+  color: white;
+
+  ion-icon {
+    font-size: 2.2rem;
+  }
+}
+
