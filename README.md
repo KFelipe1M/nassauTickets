@@ -290,7 +290,7 @@ As informações apresentadas na tela Sobre do projeto identificam a seguinte eq
 
 | Kauã Filipe | Desenvolvedor |
 | Lucas Teobaldo | Documentador |
-| Vitor Ribeiro | Testador |
+| Victor Ribeiro | Testador |
 
 **Disciplina:** Alta Performance Mobile  
 **Professor:** João Ferreira da Silva Junior  
