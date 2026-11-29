@@ -298,7 +298,3 @@ As informações apresentadas na tela Sobre do projeto identificam a seguinte eq
 O NassauTickets reúne recursos para organizar o fluxo de atendimento por meio da emissão, classificação e chamada de senhas. A separação entre frontend e backend permite que a interface se comunique com uma API responsável pela persistência dos dados.
 
 A possibilidade de utilizar MySQL ou armazenamento local em JSON oferece uma alternativa para execução em ambientes nos quais o banco de dados não esteja disponível.
-
----
-
-*Este README foi elaborado com base na estrutura e nos arquivos presentes no repositório. Recursos não identificados na implementação ou não expostos pela interface foram descritos com essa limitação.*
