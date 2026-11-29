@@ -4,11 +4,8 @@
 
 O **NassauTickets** é uma aplicação para gerenciamento de filas e atendimentos, desenvolvida para organizar a emissão e a chamada de senhas em um laboratório de análises clínicas. O sistema permite separar os atendimentos por categoria, acompanhar a situação de cada senha e registrar informações do atendimento.
 
-## Vídeo de apresentação
-
-
-
-
+Vídeo de apresentação:
+https://youtu.be/xwe_3yOHAwY
 
 O projeto está organizado em duas partes principais:
 
